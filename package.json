@@ -1,0 +1,16 @@
+{
+  "name": "biaogu",
+  "version": "1.0.0",
+  "description": "BiaoGu 台股盤後研究工具",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node tools/preview.mjs",
+    "update": "node tools/update-data.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "screenshots": "node tools/screenshots/capture.mjs",
+    "i18n": "node tools/i18n-keys.mjs --missing en"
+  },
+  "license": "MIT"
+}

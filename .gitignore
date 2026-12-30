@@ -1,0 +1,9 @@
+.local/
+migration-data/
+backup-*/
+node_modules/
+.gradle/
+.DS_Store
+*.log
+*.zip
+.env*

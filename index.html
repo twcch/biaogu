@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00765c">
+  <meta name="description" content="BiaoGu 台股盤後研究工具。查看上市、上櫃行情，追蹤自選股、分析日 K、研究族群與產業資金分布。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://www.twse.com.tw; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>BiaoGu · 台股盤後</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header><div class="wrap header">
+    <a class="brand" href="./"><img alt="" src="./icon.svg" width="32" height="32">BiaoGu</a>
+    <nav></nav>
+    <label class="search"><input type="search" id="search" maxlength="50" autocomplete="off"></label>
+    <button id="settings" class="plain"></button>
+  </div></header>
+  <main class="wrap">
+    <div class="title"><h1>台股盤後</h1><div id="date"></div><button id="refresh" class="outline"></button></div>
+    <div id="status" role="status">正在載入盤後行情…</div>
+    <div id="summary"></div>
+    <div id="workspace"></div>
+    <noscript>請啟用 JavaScript 以使用 BiaoGu。</noscript>
+    <footer></footer>
+  </main>
+  <dialog></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
